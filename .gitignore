@@ -1,0 +1,16 @@
+# Local development and signing material
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+.vscode/
+*.keystore
+*.jks
+.env
+.env.*
+!.env.example
+
+# Operating-system files
+.DS_Store
+Thumbs.db
